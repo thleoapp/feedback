@@ -1,0 +1,59 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Before posting, search the discussions: if the bug is already here,
+        add a comment about your case instead.
+
+        **Not here:**
+        - **Security problems** (a way to see or change what you should not): write to support@thleo.app.
+        - **Problems with your own account or billing** (a charge, a sign-in that fails): write to
+          support@thleo.app. We cannot look at your account from a public thread.
+
+        **Screenshots are public.** Crop or blur every name, avatar, username, email and anything
+        else about a candidate, a recruiter or you before you attach one.
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing?
+      description: The page and the steps, so we can do the same. For example, "On a candidate collection, I clicked Compare."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Copy any error message exactly.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      description: For example, "Chrome 143 on Windows 11" or "Safari on iPhone 15".
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Drag them in here, cropped or blurred as above.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I searched, and this bug is not here yet.
+          required: true
+        - label: My text and screenshots show no one's personal data, mine included.
+          required: true
+        - label: This is not a security problem, and not about my own account or billing.
+          required: true

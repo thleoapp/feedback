@@ -1,6 +1,6 @@
 # Thleo feedback
 
-Ideas and questions about [Thleo](https://thleo.app), in public, from the people who use it.
+Ideas, questions and bug reports about [Thleo](https://thleo.app), in public, from the people who use it.
 
 **[Open the discussions →](https://github.com/thleoapp/feedback/discussions)**
 
@@ -12,9 +12,20 @@ Ideas and questions about [Thleo](https://thleo.app), in public, from the people
    - **Ideas for recruiters**: something Thleo should do for people who hire.
    - **Ideas for developers**: something Thleo should do for people who write code.
    - **Questions**: how something in Thleo works today.
+   - **Bugs**: something in Thleo that does not work as it should (see below).
 3. Describe what you are trying to do, not only the button you want. "I need to know quickly whether
    a developer is still looking" helps us more than "add a green dot", because there may be a
    better way to get you there.
+
+## Report a bug
+
+1. Search first. If the bug is already here, add a comment about your case instead of a new report.
+2. Post it in **Bugs**, with what you were doing, what you expected and what happened instead. The
+   steps matter most: a bug we can repeat is a bug we can fix.
+3. Screenshots are public. Crop or blur every name, avatar, username and email, yours and anyone
+   else's, before you attach one.
+
+When a bug is fixed, we say so in its discussion and close it.
 
 ## How votes are used
 
