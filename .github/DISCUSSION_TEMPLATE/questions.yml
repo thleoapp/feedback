@@ -1,0 +1,22 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions about how Thleo works. For problems with your own account, billing or sign-in,
+        write to support@thleo.app instead: we cannot look at your account from a public thread.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you were doing, what you expected, and what happened.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: This is not about my own account or billing.
+          required: true
+        - label: I did not include anyone's personal data.
+          required: true

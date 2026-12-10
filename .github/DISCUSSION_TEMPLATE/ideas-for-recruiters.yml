@@ -1,0 +1,36 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Before posting, search the discussions: if it is already here, upvote it
+        and add a comment about your case instead. Please keep personal data out, yours and anyone else's.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: The goal, not the button. For example, "When a developer is still looking, I want to know before I write to them."
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?
+      description: How you get around it now, and what that costs you.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Thleo help?
+      description: Your idea of a solution, if you have one. Optional.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I searched, and this idea is not here yet.
+          required: true
+        - label: I did not include anyone's personal data.
+          required: true
